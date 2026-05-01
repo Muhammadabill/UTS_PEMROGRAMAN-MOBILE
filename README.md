@@ -51,6 +51,11 @@ Aplikasi ini dibuat sebagai bagian dari tugas UTS mata kuliah Pemrograman Mobile
 
 ---
 
+## 📸 Penjelasan Modul & Antarmuka Aplikasi
+<img width="1181" height="853" alt="Screenshot 2026-05-01 205655" src="https://github.com/user-attachments/assets/406e6923-f1f2-4b92-95aa-b227b8d135f5" />
+
+---
+
 ## 📱 Fitur & Tampilan Aplikasi
 
 1. **Welcome Screen**
@@ -102,19 +107,6 @@ Aplikasi ini dibuat sebagai bagian dari tugas UTS mata kuliah Pemrograman Mobile
 
 ---
 
-## ⚙️ Cara Instalasi
-
-1. Clone repository:
-
-   ```bash
-   git clone https://github.com/username/sedekahin-app.git
-   ```
-
-2. Buka di Android Studio
-
-3. Jalankan di emulator / device
-
----
 
 ## 📷 Preview
 
@@ -132,3 +124,8 @@ Project ini dibuat untuk memenuhi tugas **UTS Pemrograman Mobile Semester 4**.
 
 **Nama:** Muhamad Nabil Satriya Suntara
 **NIM:** 312410365
+
+---
+
+## 📍 Link ClickUp
+https://app.clickup.com/90182671898/v/s/901810869631
